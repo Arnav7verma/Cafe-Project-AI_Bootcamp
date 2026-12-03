@@ -19,6 +19,8 @@ A responsive, multi-page cafe website for Brew Haven Cafe in Dehradun. The site 
 - Accessible skip link and labeled navigation controls
 - Contact form validation
 - Email enquiry handoff through the visitor's mail application
+- Guided cafe assistant with visit-time and budget-based menu suggestions
+- Menu ordering form with a WhatsApp order-message handoff
 - Dynamic copyright year
 - Google Fonts and Unsplash-hosted imagery
 
@@ -73,4 +75,4 @@ Replace these placeholder details with the cafe's real information before produc
 
 ## Notes
 
-Most visual images are loaded from Unsplash and require an internet connection. Google Fonts are also loaded remotely. The contact form does not send data to a server; it opens the visitor's email application with the completed fields.
+Most visual images are loaded from Unsplash and require an internet connection. Google Fonts are also loaded remotely. The contact form does not send data to a server; it opens the visitor's email application with the completed fields. The cafe guide uses the menu and opening hours in the site to make suggestions; it does not use a live AI service or live crowd data. Orders are prepared as WhatsApp messages to +91 93364 26624, and the customer must send the message in WhatsApp. Automatic order notifications or confirmations require a backend integration.
